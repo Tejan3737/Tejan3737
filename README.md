@@ -1,58 +1,46 @@
 ```html
 <div align="center">
 
-<!-- Hacker-style header -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:010409,100:0d2818&height=160&section=header&text=TEJAN%20SHARMA&fontSize=48&fontColor=39D98A&fontAlignY=50&desc=Computer%20Science%20Engineering%20Student&descSize=16&descColor=C9D1D9&animation=fadeIn" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:000000,50:003B20,100:00FF66&text=TEJAN%20SHARMA&fontColor=00FF66&fontSize=50&fontAlignY=50&animation=fadeIn&stroke=00FF66&strokeWidth=1" width="100%" />
+<br/>
 
-```bash
-> whoami
-Tejan Sharma
-> role
-Computer Science Engineering Student
-> status
-Learning | Coding | Building
-```
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=39D98A&center=true&vCenter=true&width=600&lines=Learning+%7C+Building+%7C+Improving;Exploring+Java+and+Web+Development;Turning+ideas+into+working+projects" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=800&color=00FF66&center=true&vCenter=true&width=600&lines=Initializing+developer+profile...;Learning+Java+and+Web+Development;Turning+ideas+into+code;Always+building+something+new..." />
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Tejan3737-000000?style=for-the-badge&logo=github&logoColor=00FF66)](https://github.com/Tejan3737)
-![Profile Views](https://komarev.com/ghpvc/?username=Tejan3737&style=for-the-badge&color=003B20&label=VISITORS)
+[![GitHub](https://img.shields.io/badge/GitHub-Tejan3737-161B22?style=flat-square&logo=github&logoColor=39D98A)](https://github.com/Tejan3737)
+![Profile Views](https://komarev.com/ghpvc/?username=Tejan3737&style=flat-square&color=238636&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-## `01 // ABOUT_ME`
+## About Me
 
-```yaml
-name: Tejan Sharma
-education: Computer Science Engineering
-role: Student Developer
-interests:
-  - Software Development
-  - Web Development
-  - Problem Solving
-currently_learning:
-  - Java
-  - React
-  - MySQL
-mindset: Learn -> Build -> Improve -> Repeat
-```
+I'm Tejan Sharma, a Computer Science Engineering student interested in software development and building things with code.
 
-I enjoy understanding how things work, experimenting with code, and building projects that help me improve as a developer.
+I enjoy learning new technologies, solving programming problems, and applying what I learn through practical projects.
+
+- 🎓 Computer Science Engineering Student
+- 💻 Interested in Software and Web Development
+- 🌱 Currently learning Java, React and MySQL
+- 🧩 Enjoy exploring new technologies and solving problems
+- 🚀 Learning through experimentation and projects
 
 ---
 
-## `02 // TECH_STACK`
+## Tech Stack
 
 <div align="center">
 
-**// Programming & Development**
+**Languages & Development**
 
 <img src="https://skillicons.dev/icons?i=java,html,css,js,react,mysql&theme=dark" />
 
-**// Tools & Environment**
+<br/><br/>
+
+**Tools & Platforms**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
@@ -60,41 +48,39 @@ I enjoy understanding how things work, experimenting with code, and building pro
 
 ---
 
-## `03 // PROJECTS`
+## Featured Projects
 
-```bash
-$ ls ~/projects
-```
+I believe the best way to learn programming is by building projects and experimenting with ideas.
 
-I use GitHub to document my learning, experiment with technologies, and build practical projects.
+Explore my repositories to see what I've been working on.
 
 <div align="center">
 
 <a href="https://github.com/Tejan3737?tab=repositories">
-<img src="https://img.shields.io/badge/>>_EXPLORE_ALL_PROJECTS-000000?style=for-the-badge&logo=github&logoColor=00FF66&labelColor=001A0D" />
+<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-238636?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
 ---
 
-## `04 // GITHUB_STATS`
+## GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Tejan3737&show_icons=true&hide_border=true&bg_color=000000&title_color=00FF66&icon_color=00FF66&text_color=00CC66" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Tejan3737&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39D98A&icon_color=39D98A&text_color=C9D1D9&ring_color=39D98A" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tejan3737&layout=compact&hide_border=true&bg_color=000000&title_color=00FF66&text_color=00CC66" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tejan3737&layout=compact&hide_border=true&bg_color=0D1117&title_color=39D98A&text_color=C9D1D9" />
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tejan3737&bg_color=000000&color=00FF66&line=00AA55&point=FFFFFF&area=true&hide_border=true" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tejan3737&bg_color=0D1117&color=39D98A&line=238636&point=C9D1D9&area=true&hide_border=true" />
 
 </div>
 
 ---
 
-## `05 // CONTRIBUTION_SNAKE`
+## Contribution Activity
 
 <div align="center">
 
@@ -104,18 +90,13 @@ I use GitHub to document my learning, experiment with technologies, and build pr
 
 ---
 
-## `06 // CONNECT_WITH_ME`
+## Contact Me
 
-```bash
-$ connect --user Tejan3737
-$ echo "Open to learning and collaborating!"
-```
+I'm always happy to connect with other developers, discuss ideas, and collaborate on interesting projects.
 
 <div align="center">
 
-<a href="https://github.com/Tejan3737">
-<img src="https://img.shields.io/badge/GITHUB-00FF66?style=for-the-badge&logo=github&logoColor=000000" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-181B22?style=for-the-badge&logo=github&logoColor=39D98A)](https://github.com/Tejan3737)
 
 </div>
 
@@ -123,15 +104,9 @@ $ echo "Open to learning and collaborating!"
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=400&lines=ACCESS+GRANTED.;KEEP+CODING.+KEEP+EVOLVING." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1200&color=39D98A&center=true&vCenter=true&width=450&lines=Thanks+for+visiting+my+profile!;Keep+learning.+Keep+building." />
 
-```text
-[ SYSTEM MESSAGE ]
-There is always more to learn.
-There is always something to build.
-```
-
-**`END_OF_FILE`** 💚
+**Building skills one project at a time.**
 
 </div>
 ```
